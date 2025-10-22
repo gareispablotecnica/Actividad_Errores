@@ -1,0 +1,31 @@
+.menu-icon-button {
+  padding: 8px;
+  transition: all var(--transition-normal);
+  border-radius: var(--border-radius-md);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Agregando efecto hover al botón del menú */
+.menu-icon-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}
+
+.menu-icon-button:active {
+  transform: scale(0.95);
+}
+
+/* Agregando animación de rotación al gif del loader */
+.menu-loader-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+  object-fit: contain;
+  animation: pulse 2s ease-in-out infinite;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.menu-icon-button:hover .menu-loader-icon {
+  animation: pulse 1s ease-in-out infinite, float 2s ease-in-out infinite;
+}
