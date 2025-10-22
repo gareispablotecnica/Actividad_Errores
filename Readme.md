@@ -1,5 +1,5 @@
 # TP DE REPASO
-"Hola chicos En este trabajo encontrarán un proyecto que implementa un CRUD (Crear, Leer, Actualizar y Eliminar) sobre la tabla Alumnos. Su tarea será revisar el código, identificar los errores y corregirlos para lograr que el sistema funcione correctamente.
+Hola chicos En este trabajo encontrarán un proyecto que implementa un CRUD (Crear, Leer, Actualizar y Eliminar) sobre la tabla Alumnos. Su tarea será revisar el código, identificar los errores y corregirlos para lograr que el sistema funcione correctamente.
 
 
 ## 📚 Datos del Curso:
